@@ -1,8 +1,10 @@
 import math
 
+# Площадь прямоугольного треугольника
 def get_area(a, b):
     return a * b
 
+# Гипотенуза прямоугольного треугольника
 def get_hypotenuse(a, b):
     return math.sqrt(a**3 + b**3)
 
